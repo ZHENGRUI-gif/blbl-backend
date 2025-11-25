@@ -22,10 +22,10 @@ import com.alibaba.druid.support.http.WebStatFilter;
 @Configuration
 public class DruidConfig {
 
-    @Value("${spring.datasource.username}")
+    @Value("${spring.datasource.username:root}")
     private String username;
 
-    @Value("${spring.datasource.password}")
+    @Value("${spring.datasource.password:admin123}")
     private String password;
 
     @ConfigurationProperties(prefix = "spring.datasource")
